@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta name="description" content="24 道题，从六个维度了解兔兔的日常性格。所有计算均在浏览器本地完成。">
+  <title>兔兔性格测试｜Bunny Personality Test</title>
+  <link rel="icon" href="assets/bunny-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>main:focus{outline:none}</style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="返回兔兔性格测试首页">
+      <img src="assets/bunny-mark.svg" alt="" width="42" height="42">
+      <span><strong>兔兔性格测试</strong><small>Bunny Personality Test</small></span>
+    </a>
+    <span class="local-badge">本地计算 · 隐私友好</span>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer>
+    <p>测试结果是基于主人观察的娱乐化行为画像，不构成兽医诊断。</p>
+    <p>基于 <a href="https://github.com/daizhetang-create/petti">PetTI</a> 改造 · <a href="LICENSE">MIT License</a></p>
+  </footer>
+  <noscript><p class="noscript">请开启浏览器 JavaScript 后使用测试。</p></noscript>
+  <script src="src/data.js"></script>
+  <script src="src/scoring.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

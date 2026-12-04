@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="兔兔头像">
+  <rect width="96" height="96" rx="28" fill="#dce8d5"/>
+  <path d="M35 39C28 24 29 9 37 8c8-1 11 19 10 30M60 39c1-18 5-32 13-30 8 2 5 23-2 34" fill="#fffaf2" stroke="#5c493e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M29 58c0-16 10-25 24-25s25 10 25 26c0 18-11 27-27 27S29 76 29 58Z" fill="#fffaf2" stroke="#5c493e" stroke-width="4"/>
+  <circle cx="43" cy="56" r="3" fill="#5c493e"/><circle cx="65" cy="56" r="3" fill="#5c493e"/>
+  <path d="M51 63c2-2 5-2 7 0-1 4-6 4-7 0Zm3 4v5m0 0c-3 3-6 2-8 0m8 0c3 3 6 2 8 0" fill="none" stroke="#5c493e" stroke-width="3" stroke-linecap="round"/>
+</svg>
