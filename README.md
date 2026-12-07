@@ -2,8 +2,6 @@
 
 **[在线试用｜兔兔性格测试](https://rabbit-mbit-d8gi16rdo3b0206d6-1537144508.tcloudbaseapp.com/)** · 约 3–5 分钟，无需登录
 
-> CloudBase 默认域名当前提示访问量已达上限，在线试用可能暂时无法打开。
-
 一款面向中国大陆普通养兔用户的纯前端性格测评网页。主人回答 24 道日常场景题后，系统会在浏览器本地计算六维分数、匹配主/副性格，并生成动态饲养与互动建议。
 
 本项目基于 [PetTI](https://github.com/daizhetang-create/petti) 改造，保留 MIT 许可信息。正式版仅保留兔兔测试，不包含猫狗题目或人格内容。
@@ -63,22 +61,9 @@ src/data.js                六维、24 道题与 12 种人格配置
 src/scoring.js             计分、人格匹配与动态建议
 src/app.js                 页面、答题状态、结果与分享交互
 scripts/serve.mjs          零依赖本地静态服务器
-scripts/build-deploy.mjs   生成 CloudBase 上传包
 tests/                     评分与浏览器自动化测试
-deploy/                    可直接上传 CloudBase 的静态成品
-DEPLOY.md                  CloudBase 控制台上传说明
 docs/TEST_REPORT_CN.md     测试记录与待完成的真机项目
 ```
-
-## 中国大陆部署
-
-第一阶段使用腾讯云 CloudBase 静态网站托管及平台自动分配的默认域名，不购买域名或服务器。运行以下命令可重新生成上传包：
-
-```powershell
-node scripts/build-deploy.mjs
-```
-
-将 `deploy/` 内部内容上传到静态托管根目录。完整控制台步骤、默认域名限制和安全提示见 [CloudBase 部署说明](DEPLOY.md)。项目没有替用户开通收费服务，也没有虚构正式访问地址。
 
 ## 说明
 
